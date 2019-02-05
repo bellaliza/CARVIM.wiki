@@ -1,5 +1,5 @@
-**API Provider Documentation**
-  --------------------------
+API Provider Documentation
+--------------------------
 
 ***
 
